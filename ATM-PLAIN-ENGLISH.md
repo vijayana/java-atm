@@ -11,3 +11,6 @@ Remember your name and how much money you have. Balance is RM 1000.50.
 
 ## Step 3 - User Input
 Machine asks: how much to deposit? You type 200, balance becomes RM 1200.50.
+
+## Step 4 - If-Else
+Machine checks first: enough money? Yes, give cash. No, say insufficient, balance stays same.

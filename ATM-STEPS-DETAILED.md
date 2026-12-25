@@ -15,3 +15,9 @@
 - Code: double deposit = scanner.nextDouble(); balance = balance + deposit;
 - Learned: nextDouble() for money input, ATM all caps ok as acronym, file must match public class
 - Result: PASS - Deposit 200, New Balance RM 1200.5
+
+## Step 4 - If-Else
+- What: Withdraw check, if withdraw <= balance allow, else block
+- Code: if (withdraw <= balance) { balance = balance - withdraw; } else { Insufficient }
+- Learned: if-else protects balance, <= comparison for double
+- Result: PASS - Deposit 200 withdraw 300 = 900.5, withdraw 5000 blocked

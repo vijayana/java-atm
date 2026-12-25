@@ -13,9 +13,19 @@ public class ATM {
         System.out.print("Enter deposit amount: RM ");
         double deposit = scanner.nextDouble();
         balance = balance + deposit;
-
-        System.out.println("Deposited: RM " + deposit);
         System.out.println("New Balance: RM " + balance);
+
+        System.out.print("Enter withdraw amount: RM ");
+        double withdraw = scanner.nextDouble();
+
+        if (withdraw <= balance) {
+            balance = balance - withdraw;
+            System.out.println("Withdrawn: RM " + withdraw);
+            System.out.println("New Balance: RM " + balance);
+        } else {
+            System.out.println("Insufficient balance!");
+            System.out.println("Balance remains: RM " + balance);
+        }
 
         scanner.close();
     }
