@@ -27,3 +27,9 @@
 - Code: int choice = scanner.nextInt(); if-else chain, break on 4
 - Learned: Loop keeps program alive, nested if inside withdraw
 - Result: PASS - Deposit 200 withdraw 300 balance 900.5 exit ok
+
+## Step 6 - ArrayList
+- What: ArrayList<String> history, add on deposit/withdraw, menu 4 History 5 Exit
+- Code: history.add("Deposit RM " + deposit); for (String item : history)
+- Learned: ArrayList grows, only successful withdraw is recorded
+- Result: PASS - History shows Deposit 200.0, Withdraw 300.0

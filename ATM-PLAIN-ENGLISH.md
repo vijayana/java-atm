@@ -17,3 +17,6 @@ Machine checks first: enough money? Yes, give cash. No, say insufficient, balanc
 
 ## Step 5 - Loop Menu
 Machine stays on. You choose 1, 2, 3 again and again, until you press 4 to exit.
+
+## Step 6 - ArrayList
+Machine now remembers. Press 4 to see list of deposits and withdrawals.
