@@ -9,3 +9,9 @@
 - Code: String name = "Vijayan"; double balance = 1000.50;
 - Learned: double for money, Java prints 1000.5 not 1000.50
 - Result: PASS - Balance: RM 1000.5
+
+## Step 3 - User Input
+- What: Scanner + nextDouble() to ask deposit amount
+- Code: double deposit = scanner.nextDouble(); balance = balance + deposit;
+- Learned: nextDouble() for money input, ATM all caps ok as acronym, file must match public class
+- Result: PASS - Deposit 200, New Balance RM 1200.5

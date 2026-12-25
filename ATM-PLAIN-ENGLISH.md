@@ -8,3 +8,6 @@ Just check Java works. Print welcome message.
 
 ## Step 2 - Variables
 Remember your name and how much money you have. Balance is RM 1000.50.
+
+## Step 3 - User Input
+Machine asks: how much to deposit? You type 200, balance becomes RM 1200.50.
