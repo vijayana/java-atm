@@ -33,3 +33,9 @@
 - Code: history.add("Deposit RM " + deposit); for (String item : history)
 - Learned: ArrayList grows, only successful withdraw is recorded
 - Result: PASS - History shows Deposit 200.0, Withdraw 300.0
+
+## Step 7 - Class / Object
+- What: Account.java with name, balance, history, constructor
+- Code: Account account = new Account("Vijayan", 1000.50); account.balance
+- Learned: Class is blueprint, object holds data, this.name = name
+- Result: PASS - Same deposit/withdraw/history, balance 900.5

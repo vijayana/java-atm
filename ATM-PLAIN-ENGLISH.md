@@ -20,3 +20,6 @@ Machine stays on. You choose 1, 2, 3 again and again, until you press 4 to exit.
 
 ## Step 6 - ArrayList
 Machine now remembers. Press 4 to see list of deposits and withdrawals.
+
+## Step 7 - Class / Object
+Account is like a bank file folder. It holds name, balance, and history together.
