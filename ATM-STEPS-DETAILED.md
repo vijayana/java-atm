@@ -21,3 +21,9 @@
 - Code: if (withdraw <= balance) { balance = balance - withdraw; } else { Insufficient }
 - Learned: if-else protects balance, <= comparison for double
 - Result: PASS - Deposit 200 withdraw 300 = 900.5, withdraw 5000 blocked
+
+## Step 5 - Loop Menu
+- What: while(true) menu 1 Balance 2 Deposit 3 Withdraw 4 Exit break
+- Code: int choice = scanner.nextInt(); if-else chain, break on 4
+- Learned: Loop keeps program alive, nested if inside withdraw
+- Result: PASS - Deposit 200 withdraw 300 balance 900.5 exit ok

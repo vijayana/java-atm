@@ -14,3 +14,6 @@ Machine asks: how much to deposit? You type 200, balance becomes RM 1200.50.
 
 ## Step 4 - If-Else
 Machine checks first: enough money? Yes, give cash. No, say insufficient, balance stays same.
+
+## Step 5 - Loop Menu
+Machine stays on. You choose 1, 2, 3 again and again, until you press 4 to exit.
