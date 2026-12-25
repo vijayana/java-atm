@@ -23,3 +23,6 @@ Machine now remembers. Press 4 to see list of deposits and withdrawals.
 
 ## Step 7 - Class / Object
 Account is like a bank file folder. It holds name, balance, and history together.
+
+## Step 8 - File Save / Load
+Machine writes balance in a notebook file. Next time you come, it reads notebook and remembers.

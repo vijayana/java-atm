@@ -39,3 +39,9 @@
 - Code: Account account = new Account("Vijayan", 1000.50); account.balance
 - Learned: Class is blueprint, object holds data, this.name = name
 - Result: PASS - Same deposit/withdraw/history, balance 900.5
+
+## Step 8 - File Save / Load
+- What: save() FileWriter, load() Scanner File, account.txt line1 balance rest history
+- Code: save(account) after deposit/withdraw, load(account) at start
+- Learned: try-catch IOException, Double.parseDouble, data survives restart
+- Result: PASS - Deposit 200 exit restart balance still 1200.5
